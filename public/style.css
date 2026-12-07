@@ -1,17 +1,22 @@
+
 header {
-    margin-bottom: 10px;
+    text-align: center;
+    background-color: #ffffff;
+    max-width: 100%;
+    justify-content: space-between;
+    height: 100%;
 }
 ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
   display: flex;
-  border: 1px solid #e7e7e7;
-  background-color: #f3f3f3;
+  justify-content: center;
+  background-color: #3a0b69;
 }
 svg {
-  width: 40px;
-  height: 40px;
+  width: 20px;
+  height: 20px;
   position: relative;
   top: 20px;
 }
@@ -29,11 +34,10 @@ ul li a {
   display: block;
   color: rgb(0, 0, 0);
   text-align: center;
-    padding: 14px 16px;
+  padding: 14px 16px;
   text-decoration: none;
   font-family: "CustomFont", sans-serif;
-  font-size: 50px;
-  
+  font-size: 25px;
 }
 h3 {
   font-family: "CustomFont", sans-serif;
@@ -212,7 +216,7 @@ body {
     background-color: #ffffff;
 }
 footer p {
-    position: fixed;
+    position: static;
     bottom: 0;
     width: 100%;
     color: #000000;
@@ -257,3 +261,65 @@ footer p {
     font-family: "CustomFont", sans-serif;
     font-size: 50px;
 }
+.banner {
+    width: 100%;
+    height: 650px;
+    position: relative;
+    overflow: hidden;
+}
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.explore-button {
+    position: absolute;
+    z-index: 2;
+    bottom: 200px;
+    left: 20px;
+   
+
+    padding: 15px 35px;
+    background-color: #3a0b69;
+    color: #000;
+    text-decoration: none;
+
+    font-family: "CustomFont", sans-serif;
+    font-size: 25px;
+    border: 1px solid #000;
+    transition: 0.3s;
+    
+}
+.auctions,
+.prints,
+.stickers {
+    display: block;
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    margin: 30px 0;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.auctions a,
+.prints a,
+.stickers a {
+    display: inline-block;
+    color: black;
+    font-size: 40px;
+    text-decoration: none;
+    font-family: "CustomFont", sans-serif;
+    
+}
+
+.auctions a:hover,
+.prints a:hover,
+.stickers a:hover {
+    color: grey;
+}
+
